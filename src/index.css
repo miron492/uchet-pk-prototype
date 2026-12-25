@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Inter, Arial, system-ui, -apple-system, sans-serif;
+  background-color: #F2F4F7;
+  color: #1E293B;
+  font-size: 13px;
+}
