@@ -1,0 +1,21 @@
+# Зависимости
+node_modules/
+
+# Готовая сборка
+dist/
+dist-ssr/
+
+# Логи и кэш
+*.log
+.vite/
+
+# Локальные переменные и секреты
+.env
+.env.*
+!.env.example
+
+# Файлы ОС и редактора
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
